@@ -7,7 +7,7 @@ class MyApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       home: Scaffold(
-        appBar: AppBar(title: Text('Bernal, James')),
+        appBar: AppBar(title: Text('Task 2 Bernal')),
         backgroundColor: Colors.grey[50],
         body: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
